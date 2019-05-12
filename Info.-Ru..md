@@ -37,8 +37,7 @@ Wake-on-Lan вики.
 
 Тут все очень зависит от производителя платы и версии прошивки.
 
-Нужно зайти в настройки электропитания, обычно называется Power, и включить параметр "Включение с помощью PCI/PCIE устройств".
+Нужно зайти в настройки электропитания, обычно называется Power, и включить параметр "Resume by PCI".
 
-Так же параметр может называться: Power On By Onboard LAN, Remote Wake UP, Wake On LAN...
+Так же параметр может называться: PCI PME Wake Up, Power On By PCI Devices, PME Event Wake Up, Wake Up Events PCI Master, Wake-Up by PME...
 
-Asus:
