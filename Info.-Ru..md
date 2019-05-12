@@ -39,5 +39,5 @@ Wake-on-Lan вики.
 
 Нужно зайти в настройки электропитания, обычно называется Power, и включить параметр "Resume by PCI".
 
-Так же параметр может называться: PCI PME Wake Up, Power On By PCI Devices, PME Event Wake Up, Wake Up Events PCI Master, Wake-Up by PME...
+Возможные называния этого параметра можно посмотреть [тут](http://xiod.ru/bios-optsii-vklyucheniyaotklyucheniyaprobuzhd/) раздел "Resume by PCI PME".
 
