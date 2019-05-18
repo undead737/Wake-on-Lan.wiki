@@ -1,4 +1,0 @@
-Wake-on-Lan wiki.
-
-
-
